@@ -8,7 +8,7 @@
   <article xml:id="syllabus">
     <!--Enter appropriate course title-->
     <title>Calculus I Syllabus</title>
-    <subtitle>Math 221 - Fall 2026</subtitle>
+    <subtitle>Math 221 - Spring 2027</subtitle>
 
     <!-- Include frontmatter -->
     <xi:include href="./frontmatter.ptx" />

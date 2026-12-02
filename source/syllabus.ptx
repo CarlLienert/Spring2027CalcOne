@@ -7,8 +7,8 @@
 
   <article xml:id="syllabus">
     <!--Enter appropriate course title-->
-    <title>Course Title Syllabus</title>
-    <subtitle>Math XXX - Spring/Summer/Fall 20XX</subtitle>
+    <title>Calculus I Syllabus</title>
+    <subtitle>Math 221 - Fall 2026</subtitle>
 
     <!-- Include frontmatter -->
     <xi:include href="./frontmatter.ptx" />
@@ -20,10 +20,7 @@
   <!--include course info-->
   <xi:include href="./syllabus/syllabus-course-info.ptx" />
 
-  <!--include learning outcomes-->
-  <!--include appropriate file for indicated GTPathways courses-->
-  <!--otherwise include learning outcomes for the course you are teaching (should be on Sharepoint)-->
-  <xi:include href="./syllabus/121syllabus-learning-outcomes.ptx" />
+
 
   <!--include grading scheme and assignment types-->
   <xi:include href="./syllabus/syllabus-grading.ptx" />
@@ -34,9 +31,15 @@
   <!--include campus policies-->
   <xi:include href="./syllabus/syllabus-campus-policies.ptx" />
 
-  <!--inlcude basic needs etc.-->
-  <xi:include href="./syllabus/syllabus-student-resources.ptx" />
+    <!--include learning outcomes-->
+  <!--include appropriate file for indicated GTPathways courses-->
+  <!--otherwise include learning outcomes for the course you are teaching (should be on Sharepoint)-->
+  <xi:include href="./syllabus/221syllabus-learning-outcomes.ptx" />
 
+  <!--inlcude basic needs etc.-->
+  <!--
+  <xi:include href="./syllabus/syllabus-student-resources.ptx" />
+  -->
   <!--include course schedule-->
   <xi:include href="./syllabus/syllabus-calendar.ptx" />
 

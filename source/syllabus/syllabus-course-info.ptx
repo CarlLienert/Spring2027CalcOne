@@ -5,33 +5,33 @@
       <dl>
         <li><title>Course Title</title>
           <p>
-            Course Title
+            Calculus I
           </p>
         </li>
         <li><title>Course Number</title>
           <p>
-            MATH XXX
+            MATH 221
           </p>
         </li>
         <li><title>Credits</title>
           <p>
-            n
+            4
           </p>
         </li>
         <li><title>Times and Rooms</title>
         <!--e.g.-->
         <ul>
         <li>  
-          <em>Section 1 Time and Room(s):</em> 8:00-8:55am, MWF Noble 110, Th Noble 160
+          <em>Section 1:</em> 8:00-8:50am, MWF EBH 065, T Berndt 340
         </li>
         <li>
-            <em>Section 2 Time and Room(s):</em> 10:10-11:05am, MWF Noble 110, Th Berndt 340
+            <em>Section 3:</em> 10:10-11:05am, MTWF Berndt 340
         </li>
         <li>
-            <em>Section 3 Time and Room(s):</em> 11:25am-12:20pm, MWF Noble 110, Th Berndt 340
+            <em>Section 2:</em> 12:20pm-1:15pm, MTWF EBH 060
         </li>
         <li>
-            <em>Section 4 Time and Room(s):</em> 2:30-3:25pm, MWF Noble 110, Th Berndt 340
+            <em>Section 4:</em> 2:30-3:25pm, MTWF Berndt 340
         </li>
       </ul>
     </li>
@@ -39,12 +39,12 @@
           <ul>
             <li>
               <p>
-                <em>Section 1 - </em> Eddie Math (<url href="mailto:math_e@fortlewis.edu">math_e@fortlewis.edu</url>)
+                <em>Section 1 and 2 - </em> Carl Lienert (<url href="mailto:lienert_c@fortlewis.edu">lienert_c@fortlewis.edu</url>)
               </p>
             </li>
             <li>
               <p>
-                <em>Section 2 - </em> Emilia Numbers (<url href="mailto:enumbers@fortlewis.edu">enumbers@fortlewis.edu</url>)
+                <em>Sections 3 and 4 - </em> Raed Abdullah (<url href="mailto:rabdullah@fortlewis.edu">rabdullah@fortlewis.edu</url>)
               </p>
             </li>
           </ul>        
@@ -55,7 +55,10 @@
   <paragraphs xml:id="description">
     <title>Course Description</title>
     <p>
-      Enter the catalog description of the course here.
+      Limits, continuity, derivatives and integrals of functions of one variable including polynomial, root, rational, exponential, logarithmic, trigonometric, and inverse trigonometric functions. Applications of calculus are included. 
+    </p>
+    <p>
+      Prerequisites: Math 121 (minimum grade of C-) OR computed math placement score MA221
     </p>
   </paragraphs>
 
@@ -67,28 +70,14 @@
   <paragraphs xml:id="course-materials">
     <title>Course Materials</title>
     <p>
-      Required Text: Enter the required textbook here, include ISBN.
-    </p>
-    <p>
-      Other required software, suggested readings, course packs, et. should be included here.
+      Required Text:  Calculus: 8th Edition by Hughes-Hallett, Gleason, McCallum et al., ISBN: 978-1-119-77780-9.  This text is recommended.  
     </p>
   </paragraphs>
 
   <paragraphs xml:id="office-hours">
     <title>Student Office Hours</title>
     <p>
-    <ul>
-      <li>
-        <p>
-          <em>Eddie Math's Office Hours:</em>
-        </p>
-      </li>
-      <li>
-        <p>
-          <em>Emilia Numbers' Office Hours:</em>
-        </p>
-      </li>
-    </ul>
+    Will be posted on Canvas and on your instructor's door.
   </p>
   </paragraphs>
 
@@ -99,21 +88,21 @@
     </p>
   </paragraphs>
 
+  <!--
   <paragraphs xml:id="missing-class">
-    <!--Course policies are made by intructional teams; these are examples.-->
+    Course policies are made by intructional teams; these are examples.
     <title>Missing Class</title>
     <p>
-      If you need to miss class, that is ok. If you miss class, be sure to check Canvas and Webwork for assignments, and try to get notes from a classmate. If you're still having difficulty with the material, use office hours or the Peer Education Center to get caught up. If you need an extension on an assignment, just ask your professor and it will likely be granted.
-    </p>
-    <p>
-      If you need to miss class for an extended period of time, let your professor know so that we may work out a remote accommodation.
+      If you need to miss class, that is ok. If you miss class, be sure to check Canvas and Webwork for assignments, and try to get notes from a classmate. If you're still having difficulty with the material, use office hours or the Peer Education Center to get caught up.
     </p>
   </paragraphs>
+
+-->
 
   <paragraphs xml:id="tech">
     <title>Technology and Software Requirements</title>
     <p>
-      You will need to be able to access Canvas and Webwork (online homework system) to submit assignments online. Internet access and a scanning device are required. Calculators will not be used on exams, but will frequently be useful for homework and in class.
+      You will need to be able to access Canvas and Webwork (online homework system) and submit assignments online. Calculators will not be used on exams or quizzes.
     </p>
   </paragraphs>
 </section>

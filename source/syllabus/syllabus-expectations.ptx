@@ -1,5 +1,5 @@
 <section xml:id="course-expectations">
-  <title>Course Expectations</title>
+  <title>Course Expectations and Policies</title>
   <paragraphs>
     <title>Save Your Spot</title>
     <p>
@@ -9,9 +9,37 @@
   <paragraphs>
     <title>Course Workload and Time Management</title>
     <p>
-      How can you create a weekly schedule based on your courses and study time needed for success? As long as you know the number of credit hours you are taking, it’s easy!  In a face-to-face class, one course credit is the same as one hour of lecture per week for a 15-week term. Additionally, you need to plan for a minimum of two more hours of preparation for each credit hour (and that's according to the federal definition of a credit hour). Thus, in this face-to-face 4-credit course we will meet in person for 4 hours per week, and you should plan on a minimum average of 8 hours per week of homework, reading, and preparation outside of class. Some weeks it may be less; some weeks it may be more. This weekly amount of homework and preparation time will typically vary based on a number of factors about you as a learner and student. Please let me know if you fall behind or need any help figuring out your weekly schedule and meeting these course workload expectations. 
+      A standard time managment guidline is that you should expect to spend 2-3 hours outside of class studying for each hour of class time.  For this 4-hour class, that means you should spend 8-12 hours per week studying outside of class. 
     </p>
   </paragraphs>
+
+<paragraphs>
+      <title>Generative Artificial Intelligence Policy</title>
+       
+    <!--GAI policy may be set at the course level-->
+    <p>Electronic devices and GAI use are forbidden on all exams and quizzes in this class.</p>
+
+<p>How you use AI outside of class to study or complete homework is, of course, your decision. I encourage you to use it (or not) in a way that will translate to being able to answer questions on quizzes and exams during which you will not have access to AI.
+  </p>
+    </paragraphs>
+
+
+    
+  <paragraphs> 
+
+  <title>Recording Policy</title>
+  
+  <p>
+    In this class, students may not make audio or video recordings of any course activity unless the student has an approved accommodation from the Accessibility Resource Center permitting the recording of class meetings. In such cases, the accommodation letter must be presented to the instructor in advance of any recording and all students in the course will be notified whenever recording is taking place. Students who are permitted to record classes are not permitted to redistribute audio or video recordings from the course. Distribution without permission is a violation of federal educational privacy law.
+  </p>
+   
+
+
+  </paragraphs>
+  
+
+
+  <!--
   <paragraphs>
     <title>Diversity and Inclusive Classroom Statements </title>
     <p>
@@ -74,5 +102,30 @@
       </li>
     </ol>
   </paragraphs>
+-->
+
+<paragraphs>
+  <title>Classroom Expectations</title>
+  <p>
+    Please be respectful of your peers and your instructor:
+    <ul>
+      <li>
+        <p>
+          Be in class on time.
+        </p>
+      </li>
+      <li>
+        <p>
+          Do not come and go during class.
+        </p>
+      </li>
+      <li>
+        <p>
+          Put your phone away.
+        </p>
+      </li>
+    </ul>
+  </p>
   
+</paragraphs>
 </section>

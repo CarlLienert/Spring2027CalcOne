@@ -9,16 +9,16 @@
         <cell>Assignment Category</cell> <cell>Weight</cell>
       </row>
       <row>
-        <cell>Webwork (Online Homework System)</cell> <cell>25%</cell>
+        <cell>Webwork (Online Homework System)</cell> <cell>15%</cell>
       </row>
       <row>
-        <cell>Weekly Activities</cell> <cell>10%</cell>
+        <cell>Weekly Quizzes</cell> <cell>15%</cell>
       </row>
       <row>
-        <cell>Three Midterm Exams</cell> <cell>15% each</cell>
+        <cell>Three Midterm Exams</cell> <cell>16% each</cell>
       </row>
       <row>
-        <cell>Cumulative Final Exam</cell> <cell>20%</cell>
+        <cell>Cumulative Final Exam</cell> <cell>22%</cell>
       </row>
     </tabular>
     <p>
@@ -47,7 +47,7 @@
         <cell>C+</cell><cell><m>77\leq P &lt; 80</m></cell>
       </row>
       <row>
-        <cell>C</cell><cell><m>83\leq P &lt; 87</m></cell>
+        <cell>C</cell><cell><m>73\leq P &lt; 77</m></cell>
       </row>
       <row>
         <cell>C-</cell><cell><m>70\leq P &lt; 73</m></cell>
@@ -80,38 +80,45 @@
         <cell>Monday</cell><cell>Wednesday</cell>
       </row>
       <row>
-        <cell>Wednesday</cell><cell>Friday</cell>
+      <cell>Tuesday</cell><cell>Thursday</cell>
       </row>
       <row>
-      <cell>Thursday</cell><cell>Monday</cell>
+        <cell>Wednesday</cell><cell>Friday</cell>
       </row>
       <row>
         <cell>Friday</cell><cell>Tuesday</cell>
       </row>
     </tabular>
-    <p>
-      After the due date there will be a reduced credit period of 48 hours for each Webwork assignment in which you can receive 75% credit on all work completed.
-    </p>
+    
     <p>
       Because online homework tells you if your answer is right or wrong as soon as you submit it, and for most questions you will be allowed multiple submissions, doing online homework may take you longer than doing written homework. So, give yourself plenty of time by starting your homework ASAP after it is assigned. This will give you time to do the assignment and get help if you need it.
     </p>
   </paragraphs>
   <paragraphs xml:id="weekly-activities">
-    <title>Weekly Activities</title>
+    <title>Weekly Quizzes</title>
     <p>
-      Each week, typically on Thursdays, class time will be spent on an activity (such as a worksheet) intended to bring together material we have learned in the last week. Group work will be encouraged, but each student must turn in their own assignment.
+      There will be at least one quiz each non-exam week. To account for the potential for missed quizzes due to unforseen circumstances, we will drop the lowest 2 scores at the end of the term. If you are an athlete, please arrange to make up quizzes that fall on travel days <term>before</term> the quiz day.
     </p>
   </paragraphs>
+<!--
+  <paragraphs xml:id="engagement">
+    <title>Engagement</title>
+    <p>
+      Once a week (generally Tuesdays) we will focus more on group work. Your weekly engagement score will be based on being present and actively engaged for the duration of these class periods. The lowest two engagement scores will be dropped at the end of the term to account for unexpected circumstances that prevent attendance. 
+    </p>
+  </paragraphs>
+-->
+
   <paragraphs xml:id="midterm-exams">
     <title>Midterm Exams</title>
     <p>
-      There will be three midterm exams given in class on 9/19, 10/17, and 11/4. The class day before exams will be reserved for review. 
+      There will be three midterm exams 5:30 to 7:00pm on 16-September, 14-October, and 11-November. The class day of exams will be reserved for review. The location of the exam will be announced in class.
     </p>
   </paragraphs>
   <paragraphs xml:id="final">
     <title>Cumulative Final Exam</title>
     <p>
-      Your cumulative final exam will be Wednesday, December 10, from 7:30-9:30am. The room will be announced prior to the final exam.
+      Your cumulative final exam will be Wednesday, 9-December, from 7:30-9:30am. The room will be announced prior to the final exam.
     </p>
   </paragraphs>
 </section>
